@@ -1,0 +1,5 @@
+# Email aliases
+# Format: alias@domain target@domain
+# Example:
+#   abuse@example.com    admin@example.com
+#   postmaster@example.com    admin@example.com

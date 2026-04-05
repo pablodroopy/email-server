@@ -1,0 +1,25 @@
+# Never commit secrets
+.env
+
+# Mail data (large, sensitive)
+data/mail/
+data/mail-state/
+data/logs/
+
+# SSL certificates
+data/certs/*.pem
+data/certs/*.key
+
+# DKIM private keys
+config/docker-mailserver/opendkim/keys/**/*.private
+config/docker-mailserver/opendkim/keys/**/*.pem
+
+# SA Bayes DB
+config/docker-mailserver/spamassassin-rules.cf
+
+# OS / editor
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/

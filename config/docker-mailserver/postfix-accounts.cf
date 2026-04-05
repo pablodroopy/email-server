@@ -1,0 +1,3 @@
+# Virtual mailbox accounts
+# Format: user@domain|{SHA512-CRYPT}hashedpassword
+# Manage with: ./scripts/manage-email.sh adduser user@domain password
